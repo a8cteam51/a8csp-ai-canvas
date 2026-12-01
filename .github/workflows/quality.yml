@@ -15,23 +15,23 @@ permissions:
 jobs:
   php-lint:
     name: PHP Lint
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-lint.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-lint.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
     with:
       scripts: '["lint:php:phpcs", "lint:php:phpcs:tests", "lint:php:phpstan", "changelog:validate"]'
 
   lint-scripts-styles:
     name: JS + CSS Lint
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-scripts-styles-lint.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-scripts-styles-lint.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
 
   block-json:
     name: block.json schema
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-block-json-check.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-block-json-check.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
 
   # Every PHP file must parse from the plugin's PHP floor up. The test suites cannot prove the floor:
   # their tooling needs a newer PHP than the plugin does.
   php-syntax:
     name: PHP Syntax
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-syntax-check.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-syntax-check.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
     with:
       php-versions: '["8.4", "8.5", "8.6"]'
 
