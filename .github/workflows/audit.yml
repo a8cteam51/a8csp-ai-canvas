@@ -18,4 +18,4 @@ permissions:
 jobs:
   supply-chain:
     name: Supply-chain audit
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-supply-chain-audit.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-supply-chain-audit.yml@31248757c728f3f1e010545b2e86507bf98b0900 # v1.3.1

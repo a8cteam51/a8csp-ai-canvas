@@ -26,7 +26,7 @@ jobs:
     permissions:
       actions: read
       contents: write
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-release.yml@295fdb54961eb5a95ec9ed52f183cb44a16e004b # v1.1.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-release.yml@31248757c728f3f1e010545b2e86507bf98b0900 # v1.3.1
     with:
       plugin-slug: ${{ github.event.repository.name }}
       # Matches the plugin header's Requires PHP; below it WordPress refuses to activate the artifact.
